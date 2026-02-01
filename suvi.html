@@ -1,0 +1,350 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine 💖</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+
+            /* Full background image without distortion */
+            background-image: url("cutepanda_hxqgcx.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Soft pink overlay so content pops */
+        body::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 192, 203, 0.75);
+            z-index: 0;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            width: 90%;
+            max-width: 420px;
+            padding: 35px 30px;
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(16px);
+            border-radius: 28px;
+
+            box-shadow:
+                0 25px 60px rgba(255, 105, 180, 0.4),
+                inset 0 0 25px rgba(255, 255, 255, 0.4);
+
+            animation: fadeIn 0.8s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .question {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #b03060;
+            margin-bottom: 35px;
+            line-height: 1.4;
+        }
+
+        /* Button container */
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            position: relative;
+            height: 55px;
+        }
+
+        /* SAME SIZE BUTTONS */
+        button {
+            width: 120px;
+            height: 48px;
+            border-radius: 30px;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        /* YES button */
+        #yesBtn {
+            background: linear-gradient(135deg, #ff5c8d, #ff8fab);
+            color: white;
+            box-shadow: 0 8px 20px rgba(255, 92, 141, 0.45);
+        }
+
+        #yesBtn:hover {
+            transform: scale(1.1);
+        }
+
+        /* NO button */
+        #noBtn {
+            background: white;
+            color: #ff5c8d;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            position: relative;
+        }
+
+        /* Result */
+        .result {
+            display: none;
+            margin-top: 30px;
+            font-size: 2rem;
+            color: #ff2f92;
+            animation: pop 0.6s ease;
+        }
+
+        @keyframes pop {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .hearts {
+            font-size: 2.2rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="question">
+            Will you be my Valentine,<br> Suvigya? 💖
+        </div>
+
+        <div class="buttons">
+            <button id="yesBtn">YES</button>
+            <button id="noBtn">NO</button>
+        </div>
+
+        <div class="result" id="result">
+            YAY!!! Pui Pui Pui🥰💘💖
+            <div class="hearts">💞 💗 💓 💕</div>
+        </div>
+    </div>
+
+    <script>
+        const noBtn = document.getElementById("noBtn");
+        const yesBtn = document.getElementById("yesBtn");
+        const result = document.getElementById("result");
+
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * 200 - 100;
+            const y = Math.random() * 120 - 60;
+            noBtn.style.transform = `translate(${x}px, ${y}px)`;
+        });
+
+        yesBtn.addEventListener("click", () => {
+            result.style.display = "block";
+            document.querySelector(".buttons").style.display = "none";
+        });
+    </script>
+
+</body>
+
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine 💖</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            background-image: url("cutepanda_hxqgcx.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        body::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(255, 192, 203, 0.75);
+            z-index: 0;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            width: 90%;
+            max-width: 420px;
+            padding: 35px 30px;
+            text-align: center;
+
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(16px);
+            border-radius: 28px;
+
+            box-shadow:
+                0 25px 60px rgba(255, 105, 180, 0.4),
+                inset 0 0 25px rgba(255, 255, 255, 0.4);
+        }
+
+        .question {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #b03060;
+            margin-bottom: 35px;
+            line-height: 1.4;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            height: 55px;
+        }
+
+        button {
+            width: 120px;
+            height: 48px;
+            border-radius: 30px;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        #yesBtn {
+            background: linear-gradient(135deg, #ff5c8d, #ff8fab);
+            color: white;
+            box-shadow: 0 8px 20px rgba(255, 92, 141, 0.45);
+        }
+
+        #yesBtn:hover {
+            transform: scale(1.1);
+        }
+
+        #noBtn {
+            background: white;
+            color: #ff5c8d;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* RESULT SECTION */
+        .result {
+            display: none;
+            margin-top: 25px;
+            animation: pop 0.6s ease;
+        }
+
+        .result h2 {
+            font-size: 2rem;
+            color: #ff2f92;
+            margin-bottom: 15px;
+        }
+
+        .result img {
+            width: 120px;
+            max-width: 100%;
+        }
+
+        @keyframes pop {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="question">
+            Will you Marry Me,<br> Suvigya? 💖
+        </div>
+
+        <div class="buttons" id="buttons">
+            <button id="yesBtn">YES</button>
+            <button id="noBtn">NO</button>
+        </div>
+
+        <div class="result" id="result">
+            <h2>YAY!! Pui Pui Pui 💖</h2>
+            <img src="16a60648833efc1e8961f40b2ab66ccf.gif" alt="Cute Pui Pui">
+        </div>
+    </div>
+
+    <script>
+        const noBtn = document.getElementById("noBtn");
+        const yesBtn = document.getElementById("yesBtn");
+        const result = document.getElementById("result");
+        const buttons = document.getElementById("buttons");
+
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * 200 - 100;
+            const y = Math.random() * 120 - 60;
+            noBtn.style.transform = `translate(${x}px, ${y}px)`;
+        });
+
+        yesBtn.addEventListener("click", () => {
+            buttons.style.display = "none";
+            result.style.display = "block";
+        });
+    </script>
+
+</body>
+
+</html>
